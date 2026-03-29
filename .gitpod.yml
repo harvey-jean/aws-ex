@@ -1,0 +1,6 @@
+tasks:
+  - name: Setup
+    init: echo "workspace ready"
+
+vscode:
+  extensions: []
